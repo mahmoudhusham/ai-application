@@ -1,0 +1,4 @@
+pair,overlap_start,overlap_end,shared_days,only_in_yahoo_daily,only_in_hourly_rebuilt,open_median_diff_pct,high_median_diff_pct,low_median_diff_pct,close_median_diff_pct,same_direction_share
+EURUSD,2024-12-19,2026-10-30,482,0,5,0.027,0.0237,0.0268,0.231,0.499
+GBPUSD,2024-12-19,2026-10-30,482,0,5,0.0134,0.0068,0.0062,0.2619,0.468
+USDJPY,2024-12-19,2026-10-30,482,0,5,0.0208,0.0128,0.0154,0.2871,0.509

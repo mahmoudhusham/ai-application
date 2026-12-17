@@ -1,0 +1,1277 @@
+event_date,currency,event_type,source
+2003-01-03,USD,nfp,BLS release rule (third Friday after reference week)
+2003-01-09,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2003-01-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2003-01-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-01-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2003-02-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2003-02-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2003-02-07,USD,nfp,BLS release rule (third Friday after reference week)
+2003-02-14,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-03-05,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-03-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2003-03-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2003-03-07,USD,nfp,BLS release rule (third Friday after reference week)
+2003-03-18,USD,rate_decision,federalreserve.gov FOMC meetings
+2003-03-25,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-04-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2003-04-04,USD,nfp,BLS release rule (third Friday after reference week)
+2003-04-08,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-04-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2003-04-30,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-05-02,USD,nfp,BLS release rule (third Friday after reference week)
+2003-05-06,USD,rate_decision,federalreserve.gov FOMC meetings
+2003-05-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2003-05-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2003-05-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-06-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2003-06-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2003-06-06,USD,nfp,BLS release rule (third Friday after reference week)
+2003-06-11,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-06-25,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-06-25,USD,rate_decision,federalreserve.gov FOMC meetings
+2003-07-03,USD,nfp,BLS release rule (third Friday after reference week)
+2003-07-10,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2003-07-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2003-07-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-07-31,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2003-08-01,USD,nfp,BLS release rule (third Friday after reference week)
+2003-08-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2003-08-08,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-08-12,USD,rate_decision,federalreserve.gov FOMC meetings
+2003-09-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2003-09-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2003-09-05,USD,nfp,BLS release rule (third Friday after reference week)
+2003-09-12,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-09-16,USD,rate_decision,federalreserve.gov FOMC meetings
+2003-10-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2003-10-03,USD,nfp,BLS release rule (third Friday after reference week)
+2003-10-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2003-10-10,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-10-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2003-10-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-11-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2003-11-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2003-11-07,USD,nfp,BLS release rule (third Friday after reference week)
+2003-11-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2003-12-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2003-12-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2003-12-05,USD,nfp,BLS release rule (third Friday after reference week)
+2003-12-09,USD,rate_decision,federalreserve.gov FOMC meetings
+2003-12-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-01-02,USD,nfp,BLS release rule (third Friday after reference week)
+2004-01-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2004-01-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2004-01-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-01-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2004-02-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2004-02-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2004-02-05,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-02-06,USD,nfp,BLS release rule (third Friday after reference week)
+2004-02-26,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-03-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2004-03-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2004-03-05,USD,nfp,BLS release rule (third Friday after reference week)
+2004-03-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-03-16,USD,rate_decision,federalreserve.gov FOMC meetings
+2004-04-01,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2004-04-02,USD,nfp,BLS release rule (third Friday after reference week)
+2004-04-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2004-04-09,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-04-28,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-05-04,USD,rate_decision,federalreserve.gov FOMC meetings
+2004-05-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2004-05-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2004-05-07,USD,nfp,BLS release rule (third Friday after reference week)
+2004-05-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-06-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2004-06-04,USD,nfp,BLS release rule (third Friday after reference week)
+2004-06-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2004-06-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-06-25,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-06-30,USD,rate_decision,federalreserve.gov FOMC meetings
+2004-07-01,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2004-07-02,USD,nfp,BLS release rule (third Friday after reference week)
+2004-07-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2004-07-13,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-08-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2004-08-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2004-08-06,USD,nfp,BLS release rule (third Friday after reference week)
+2004-08-10,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-08-10,USD,rate_decision,federalreserve.gov FOMC meetings
+2004-09-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2004-09-03,USD,nfp,BLS release rule (third Friday after reference week)
+2004-09-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2004-09-09,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-09-21,USD,rate_decision,federalreserve.gov FOMC meetings
+2004-10-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2004-10-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2004-10-08,USD,nfp,BLS release rule (third Friday after reference week)
+2004-10-13,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-10-29,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-11-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2004-11-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2004-11-05,USD,nfp,BLS release rule (third Friday after reference week)
+2004-11-10,USD,rate_decision,federalreserve.gov FOMC meetings
+2004-11-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2004-12-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2004-12-03,USD,nfp,BLS release rule (third Friday after reference week)
+2004-12-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2004-12-14,USD,rate_decision,federalreserve.gov FOMC meetings
+2004-12-17,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-01-07,USD,nfp,BLS release rule (third Friday after reference week)
+2005-01-13,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2005-01-13,GBP,rate_decision,bankofengland.co.uk MPC dates
+2005-01-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-02-02,USD,rate_decision,federalreserve.gov FOMC meetings
+2005-02-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2005-02-04,USD,nfp,BLS release rule (third Friday after reference week)
+2005-02-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2005-02-17,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-03-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2005-03-04,USD,nfp,BLS release rule (third Friday after reference week)
+2005-03-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2005-03-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-03-22,USD,rate_decision,federalreserve.gov FOMC meetings
+2005-04-01,USD,nfp,BLS release rule (third Friday after reference week)
+2005-04-06,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-04-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2005-04-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2005-04-28,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-05-03,USD,rate_decision,federalreserve.gov FOMC meetings
+2005-05-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2005-05-06,USD,nfp,BLS release rule (third Friday after reference week)
+2005-05-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2005-05-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-06-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2005-06-03,USD,nfp,BLS release rule (third Friday after reference week)
+2005-06-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2005-06-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-06-30,USD,rate_decision,federalreserve.gov FOMC meetings
+2005-07-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2005-07-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2005-07-08,USD,nfp,BLS release rule (third Friday after reference week)
+2005-07-13,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-07-27,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-08-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2005-08-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2005-08-05,USD,nfp,BLS release rule (third Friday after reference week)
+2005-08-09,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-08-09,USD,rate_decision,federalreserve.gov FOMC meetings
+2005-09-01,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2005-09-02,USD,nfp,BLS release rule (third Friday after reference week)
+2005-09-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2005-09-08,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-09-20,USD,rate_decision,federalreserve.gov FOMC meetings
+2005-10-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2005-10-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2005-10-07,USD,nfp,BLS release rule (third Friday after reference week)
+2005-10-12,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-10-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-11-01,USD,rate_decision,federalreserve.gov FOMC meetings
+2005-11-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2005-11-04,USD,nfp,BLS release rule (third Friday after reference week)
+2005-11-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2005-11-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2005-12-01,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2005-12-02,USD,nfp,BLS release rule (third Friday after reference week)
+2005-12-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2005-12-13,USD,rate_decision,federalreserve.gov FOMC meetings
+2005-12-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-01-06,USD,nfp,BLS release rule (third Friday after reference week)
+2006-01-12,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2006-01-12,GBP,rate_decision,bankofengland.co.uk MPC dates
+2006-01-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-01-31,USD,rate_decision,federalreserve.gov FOMC meetings
+2006-02-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2006-02-03,USD,nfp,BLS release rule (third Friday after reference week)
+2006-02-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2006-02-09,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-03-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2006-03-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2006-03-09,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-03-10,USD,nfp,BLS release rule (third Friday after reference week)
+2006-03-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2006-04-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2006-04-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2006-04-07,USD,nfp,BLS release rule (third Friday after reference week)
+2006-04-11,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-04-28,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-05-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2006-05-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2006-05-05,USD,nfp,BLS release rule (third Friday after reference week)
+2006-05-10,USD,rate_decision,federalreserve.gov FOMC meetings
+2006-05-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-06-02,USD,nfp,BLS release rule (third Friday after reference week)
+2006-06-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2006-06-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2006-06-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-06-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2006-07-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2006-07-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2006-07-07,USD,nfp,BLS release rule (third Friday after reference week)
+2006-07-14,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-08-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2006-08-03,GBP,rate_decision,bankofengland.co.uk MPC dates
+2006-08-04,USD,nfp,BLS release rule (third Friday after reference week)
+2006-08-08,USD,rate_decision,federalreserve.gov FOMC meetings
+2006-08-11,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-08-31,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2006-09-01,USD,nfp,BLS release rule (third Friday after reference week)
+2006-09-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2006-09-08,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-09-20,USD,rate_decision,federalreserve.gov FOMC meetings
+2006-10-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2006-10-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2006-10-06,USD,nfp,BLS release rule (third Friday after reference week)
+2006-10-13,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-10-25,USD,rate_decision,federalreserve.gov FOMC meetings
+2006-10-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-11-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2006-11-03,USD,nfp,BLS release rule (third Friday after reference week)
+2006-11-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2006-11-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2006-12-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2006-12-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2006-12-08,USD,nfp,BLS release rule (third Friday after reference week)
+2006-12-12,USD,rate_decision,federalreserve.gov FOMC meetings
+2006-12-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-01-05,USD,nfp,BLS release rule (third Friday after reference week)
+2007-01-11,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2007-01-11,GBP,rate_decision,bankofengland.co.uk MPC dates
+2007-01-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-01-31,USD,rate_decision,federalreserve.gov FOMC meetings
+2007-02-02,USD,nfp,BLS release rule (third Friday after reference week)
+2007-02-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2007-02-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2007-02-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-03-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2007-03-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2007-03-09,USD,nfp,BLS release rule (third Friday after reference week)
+2007-03-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-03-21,USD,rate_decision,federalreserve.gov FOMC meetings
+2007-04-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2007-04-06,USD,nfp,BLS release rule (third Friday after reference week)
+2007-04-10,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-04-12,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2007-04-27,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-05-04,USD,nfp,BLS release rule (third Friday after reference week)
+2007-05-09,USD,rate_decision,federalreserve.gov FOMC meetings
+2007-05-10,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2007-05-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2007-05-17,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-06-01,USD,nfp,BLS release rule (third Friday after reference week)
+2007-06-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2007-06-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2007-06-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-06-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2007-07-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2007-07-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2007-07-06,USD,nfp,BLS release rule (third Friday after reference week)
+2007-07-12,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-08-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2007-08-02,GBP,rate_decision,bankofengland.co.uk MPC dates
+2007-08-03,USD,nfp,BLS release rule (third Friday after reference week)
+2007-08-07,USD,rate_decision,federalreserve.gov FOMC meetings
+2007-08-23,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-09-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2007-09-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2007-09-07,USD,nfp,BLS release rule (third Friday after reference week)
+2007-09-18,USD,rate_decision,federalreserve.gov FOMC meetings
+2007-09-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-10-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2007-10-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2007-10-05,USD,nfp,BLS release rule (third Friday after reference week)
+2007-10-11,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-10-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-10-31,USD,rate_decision,federalreserve.gov FOMC meetings
+2007-11-02,USD,nfp,BLS release rule (third Friday after reference week)
+2007-11-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2007-11-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2007-11-13,JPY,rate_decision,boj.or.jp monetary policy meetings
+2007-12-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2007-12-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2007-12-07,USD,nfp,BLS release rule (third Friday after reference week)
+2007-12-11,USD,rate_decision,federalreserve.gov FOMC meetings
+2007-12-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-01-04,USD,nfp,BLS release rule (third Friday after reference week)
+2008-01-10,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2008-01-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2008-01-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-01-30,USD,rate_decision,federalreserve.gov FOMC meetings
+2008-02-01,USD,nfp,BLS release rule (third Friday after reference week)
+2008-02-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2008-02-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2008-02-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-03-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2008-03-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2008-03-07,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-03-07,USD,nfp,BLS release rule (third Friday after reference week)
+2008-03-18,USD,rate_decision,federalreserve.gov FOMC meetings
+2008-04-04,USD,nfp,BLS release rule (third Friday after reference week)
+2008-04-09,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-04-10,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2008-04-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2008-04-30,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-04-30,USD,rate_decision,federalreserve.gov FOMC meetings
+2008-05-02,USD,nfp,BLS release rule (third Friday after reference week)
+2008-05-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2008-05-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2008-05-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-06-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2008-06-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2008-06-06,USD,nfp,BLS release rule (third Friday after reference week)
+2008-06-13,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-06-25,USD,rate_decision,federalreserve.gov FOMC meetings
+2008-07-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2008-07-03,USD,nfp,BLS release rule (third Friday after reference week)
+2008-07-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2008-07-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-08-01,USD,nfp,BLS release rule (third Friday after reference week)
+2008-08-05,USD,rate_decision,federalreserve.gov FOMC meetings
+2008-08-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2008-08-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2008-08-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-09-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2008-09-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2008-09-05,USD,nfp,BLS release rule (third Friday after reference week)
+2008-09-16,USD,rate_decision,federalreserve.gov FOMC meetings
+2008-09-17,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-10-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2008-10-03,USD,nfp,BLS release rule (third Friday after reference week)
+2008-10-07,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-10-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2008-10-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-11-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2008-11-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2008-11-07,USD,nfp,BLS release rule (third Friday after reference week)
+2008-11-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2008-12-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2008-12-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2008-12-05,USD,nfp,BLS release rule (third Friday after reference week)
+2008-12-16,USD,rate_decision,federalreserve.gov FOMC meetings
+2008-12-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-01-02,USD,nfp,BLS release rule (third Friday after reference week)
+2009-01-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2009-01-15,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2009-01-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-01-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2009-02-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2009-02-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2009-02-06,USD,nfp,BLS release rule (third Friday after reference week)
+2009-02-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-03-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2009-03-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2009-03-06,USD,nfp,BLS release rule (third Friday after reference week)
+2009-03-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-03-18,USD,rate_decision,federalreserve.gov FOMC meetings
+2009-04-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2009-04-03,USD,nfp,BLS release rule (third Friday after reference week)
+2009-04-07,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-04-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2009-04-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2009-04-30,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-05-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2009-05-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2009-05-08,USD,nfp,BLS release rule (third Friday after reference week)
+2009-05-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-06-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2009-06-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2009-06-05,USD,nfp,BLS release rule (third Friday after reference week)
+2009-06-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-06-24,USD,rate_decision,federalreserve.gov FOMC meetings
+2009-07-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2009-07-03,USD,nfp,BLS release rule (third Friday after reference week)
+2009-07-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2009-07-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-08-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2009-08-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2009-08-07,USD,nfp,BLS release rule (third Friday after reference week)
+2009-08-11,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-08-12,USD,rate_decision,federalreserve.gov FOMC meetings
+2009-09-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2009-09-04,USD,nfp,BLS release rule (third Friday after reference week)
+2009-09-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2009-09-17,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-09-23,USD,rate_decision,federalreserve.gov FOMC meetings
+2009-10-02,USD,nfp,BLS release rule (third Friday after reference week)
+2009-10-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2009-10-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2009-10-14,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-10-30,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-11-04,USD,rate_decision,federalreserve.gov FOMC meetings
+2009-11-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2009-11-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2009-11-06,USD,nfp,BLS release rule (third Friday after reference week)
+2009-11-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2009-12-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2009-12-04,USD,nfp,BLS release rule (third Friday after reference week)
+2009-12-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2009-12-16,USD,rate_decision,federalreserve.gov FOMC meetings
+2009-12-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-01-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2010-01-08,USD,nfp,BLS release rule (third Friday after reference week)
+2010-01-14,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2010-01-26,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-01-27,USD,rate_decision,federalreserve.gov FOMC meetings
+2010-02-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2010-02-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2010-02-05,USD,nfp,BLS release rule (third Friday after reference week)
+2010-02-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-03-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2010-03-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2010-03-05,USD,nfp,BLS release rule (third Friday after reference week)
+2010-03-16,USD,rate_decision,federalreserve.gov FOMC meetings
+2010-03-17,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-04-02,USD,nfp,BLS release rule (third Friday after reference week)
+2010-04-07,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-04-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2010-04-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2010-04-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2010-04-30,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-05-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2010-05-07,USD,nfp,BLS release rule (third Friday after reference week)
+2010-05-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2010-05-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-06-04,USD,nfp,BLS release rule (third Friday after reference week)
+2010-06-10,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2010-06-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2010-06-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-06-23,USD,rate_decision,federalreserve.gov FOMC meetings
+2010-07-02,USD,nfp,BLS release rule (third Friday after reference week)
+2010-07-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2010-07-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2010-07-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-08-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2010-08-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2010-08-06,USD,nfp,BLS release rule (third Friday after reference week)
+2010-08-10,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-08-10,USD,rate_decision,federalreserve.gov FOMC meetings
+2010-09-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2010-09-03,USD,nfp,BLS release rule (third Friday after reference week)
+2010-09-07,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-09-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2010-09-21,USD,rate_decision,federalreserve.gov FOMC meetings
+2010-10-05,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-10-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2010-10-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2010-10-08,USD,nfp,BLS release rule (third Friday after reference week)
+2010-10-28,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-11-03,USD,rate_decision,federalreserve.gov FOMC meetings
+2010-11-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2010-11-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2010-11-05,JPY,rate_decision,boj.or.jp monetary policy meetings
+2010-11-05,USD,nfp,BLS release rule (third Friday after reference week)
+2010-12-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2010-12-03,USD,nfp,BLS release rule (third Friday after reference week)
+2010-12-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2010-12-14,USD,rate_decision,federalreserve.gov FOMC meetings
+2010-12-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-01-07,USD,nfp,BLS release rule (third Friday after reference week)
+2011-01-13,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2011-01-13,GBP,rate_decision,bankofengland.co.uk MPC dates
+2011-01-25,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-01-26,USD,rate_decision,federalreserve.gov FOMC meetings
+2011-02-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2011-02-04,USD,nfp,BLS release rule (third Friday after reference week)
+2011-02-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2011-02-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-03-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2011-03-04,USD,nfp,BLS release rule (third Friday after reference week)
+2011-03-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2011-03-14,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-03-15,USD,rate_decision,federalreserve.gov FOMC meetings
+2011-04-01,USD,nfp,BLS release rule (third Friday after reference week)
+2011-04-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2011-04-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2011-04-07,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-04-27,USD,rate_decision,federalreserve.gov FOMC meetings
+2011-04-28,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-05-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2011-05-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2011-05-06,USD,nfp,BLS release rule (third Friday after reference week)
+2011-05-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-06-03,USD,nfp,BLS release rule (third Friday after reference week)
+2011-06-09,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2011-06-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2011-06-14,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-06-22,USD,rate_decision,federalreserve.gov FOMC meetings
+2011-07-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2011-07-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2011-07-08,USD,nfp,BLS release rule (third Friday after reference week)
+2011-07-12,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-08-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2011-08-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2011-08-04,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-08-05,USD,nfp,BLS release rule (third Friday after reference week)
+2011-08-09,USD,rate_decision,federalreserve.gov FOMC meetings
+2011-09-02,USD,nfp,BLS release rule (third Friday after reference week)
+2011-09-07,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-09-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2011-09-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2011-09-21,USD,rate_decision,federalreserve.gov FOMC meetings
+2011-10-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2011-10-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2011-10-07,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-10-07,USD,nfp,BLS release rule (third Friday after reference week)
+2011-10-27,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-11-02,USD,rate_decision,federalreserve.gov FOMC meetings
+2011-11-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2011-11-04,USD,nfp,BLS release rule (third Friday after reference week)
+2011-11-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2011-11-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2011-12-02,USD,nfp,BLS release rule (third Friday after reference week)
+2011-12-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2011-12-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2011-12-13,USD,rate_decision,federalreserve.gov FOMC meetings
+2011-12-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-01-06,USD,nfp,BLS release rule (third Friday after reference week)
+2012-01-12,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2012-01-12,GBP,rate_decision,bankofengland.co.uk MPC dates
+2012-01-24,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-01-25,USD,rate_decision,federalreserve.gov FOMC meetings
+2012-02-03,USD,nfp,BLS release rule (third Friday after reference week)
+2012-02-09,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2012-02-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2012-02-14,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-03-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2012-03-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2012-03-09,USD,nfp,BLS release rule (third Friday after reference week)
+2012-03-13,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-03-13,USD,rate_decision,federalreserve.gov FOMC meetings
+2012-04-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2012-04-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2012-04-06,USD,nfp,BLS release rule (third Friday after reference week)
+2012-04-10,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-04-25,USD,rate_decision,federalreserve.gov FOMC meetings
+2012-04-27,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-05-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2012-05-04,USD,nfp,BLS release rule (third Friday after reference week)
+2012-05-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2012-05-23,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-06-01,USD,nfp,BLS release rule (third Friday after reference week)
+2012-06-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2012-06-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2012-06-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-06-20,USD,rate_decision,federalreserve.gov FOMC meetings
+2012-07-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2012-07-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2012-07-06,USD,nfp,BLS release rule (third Friday after reference week)
+2012-07-12,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-08-01,USD,rate_decision,federalreserve.gov FOMC meetings
+2012-08-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2012-08-02,GBP,rate_decision,bankofengland.co.uk MPC dates
+2012-08-03,USD,nfp,BLS release rule (third Friday after reference week)
+2012-08-09,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-09-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2012-09-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2012-09-07,USD,nfp,BLS release rule (third Friday after reference week)
+2012-09-13,USD,rate_decision,federalreserve.gov FOMC meetings
+2012-09-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-10-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2012-10-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2012-10-05,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-10-05,USD,nfp,BLS release rule (third Friday after reference week)
+2012-10-24,USD,rate_decision,federalreserve.gov FOMC meetings
+2012-10-30,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-11-02,USD,nfp,BLS release rule (third Friday after reference week)
+2012-11-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2012-11-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2012-11-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2012-12-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2012-12-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2012-12-07,USD,nfp,BLS release rule (third Friday after reference week)
+2012-12-12,USD,rate_decision,federalreserve.gov FOMC meetings
+2012-12-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-01-04,USD,nfp,BLS release rule (third Friday after reference week)
+2013-01-10,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2013-01-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2013-01-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-01-30,USD,rate_decision,federalreserve.gov FOMC meetings
+2013-02-01,USD,nfp,BLS release rule (third Friday after reference week)
+2013-02-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2013-02-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2013-02-14,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-03-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2013-03-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2013-03-07,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-03-08,USD,nfp,BLS release rule (third Friday after reference week)
+2013-03-20,USD,rate_decision,federalreserve.gov FOMC meetings
+2013-04-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2013-04-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2013-04-04,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-04-05,USD,nfp,BLS release rule (third Friday after reference week)
+2013-04-26,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-05-01,USD,rate_decision,federalreserve.gov FOMC meetings
+2013-05-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2013-05-03,USD,nfp,BLS release rule (third Friday after reference week)
+2013-05-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2013-05-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-06-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2013-06-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2013-06-07,USD,nfp,BLS release rule (third Friday after reference week)
+2013-06-11,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-06-19,USD,rate_decision,federalreserve.gov FOMC meetings
+2013-07-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2013-07-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2013-07-05,USD,nfp,BLS release rule (third Friday after reference week)
+2013-07-11,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-07-31,USD,rate_decision,federalreserve.gov FOMC meetings
+2013-08-01,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2013-08-01,GBP,rate_decision,bankofengland.co.uk MPC dates
+2013-08-02,USD,nfp,BLS release rule (third Friday after reference week)
+2013-08-08,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-09-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2013-09-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2013-09-05,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-09-06,USD,nfp,BLS release rule (third Friday after reference week)
+2013-09-18,USD,rate_decision,federalreserve.gov FOMC meetings
+2013-10-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2013-10-04,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-10-04,USD,nfp,BLS release rule (third Friday after reference week)
+2013-10-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2013-10-30,USD,rate_decision,federalreserve.gov FOMC meetings
+2013-10-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-11-01,USD,nfp,BLS release rule (third Friday after reference week)
+2013-11-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2013-11-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2013-11-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2013-12-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2013-12-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2013-12-06,USD,nfp,BLS release rule (third Friday after reference week)
+2013-12-18,USD,rate_decision,federalreserve.gov FOMC meetings
+2013-12-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-01-03,USD,nfp,BLS release rule (third Friday after reference week)
+2014-01-09,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2014-01-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2014-01-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-01-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2014-02-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2014-02-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2014-02-07,USD,nfp,BLS release rule (third Friday after reference week)
+2014-02-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-03-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2014-03-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2014-03-07,USD,nfp,BLS release rule (third Friday after reference week)
+2014-03-11,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-03-19,USD,rate_decision,federalreserve.gov FOMC meetings
+2014-04-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2014-04-04,USD,nfp,BLS release rule (third Friday after reference week)
+2014-04-08,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-04-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2014-04-30,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-04-30,USD,rate_decision,federalreserve.gov FOMC meetings
+2014-05-02,USD,nfp,BLS release rule (third Friday after reference week)
+2014-05-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2014-05-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2014-05-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-06-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2014-06-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2014-06-06,USD,nfp,BLS release rule (third Friday after reference week)
+2014-06-13,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-06-18,USD,rate_decision,federalreserve.gov FOMC meetings
+2014-07-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2014-07-03,USD,nfp,BLS release rule (third Friday after reference week)
+2014-07-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2014-07-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-07-30,USD,rate_decision,federalreserve.gov FOMC meetings
+2014-08-01,USD,nfp,BLS release rule (third Friday after reference week)
+2014-08-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2014-08-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2014-08-08,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-09-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2014-09-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2014-09-04,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-09-05,USD,nfp,BLS release rule (third Friday after reference week)
+2014-09-17,USD,rate_decision,federalreserve.gov FOMC meetings
+2014-10-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2014-10-03,USD,nfp,BLS release rule (third Friday after reference week)
+2014-10-07,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-10-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2014-10-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2014-10-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-11-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2014-11-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2014-11-07,USD,nfp,BLS release rule (third Friday after reference week)
+2014-11-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2014-12-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2014-12-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2014-12-05,USD,nfp,BLS release rule (third Friday after reference week)
+2014-12-17,USD,rate_decision,federalreserve.gov FOMC meetings
+2014-12-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-01-02,USD,nfp,BLS release rule (third Friday after reference week)
+2015-01-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2015-01-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-01-22,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2015-01-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2015-02-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2015-02-06,USD,nfp,BLS release rule (third Friday after reference week)
+2015-02-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-03-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2015-03-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2015-03-06,USD,nfp,BLS release rule (third Friday after reference week)
+2015-03-17,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-03-18,USD,rate_decision,federalreserve.gov FOMC meetings
+2015-04-03,USD,nfp,BLS release rule (third Friday after reference week)
+2015-04-08,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-04-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2015-04-15,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2015-04-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2015-04-30,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-05-08,USD,nfp,BLS release rule (third Friday after reference week)
+2015-05-11,GBP,rate_decision,bankofengland.co.uk MPC dates
+2015-05-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-06-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2015-06-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2015-06-05,USD,nfp,BLS release rule (third Friday after reference week)
+2015-06-17,USD,rate_decision,federalreserve.gov FOMC meetings
+2015-06-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-07-03,USD,nfp,BLS release rule (third Friday after reference week)
+2015-07-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2015-07-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-07-16,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2015-07-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2015-08-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2015-08-07,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-08-07,USD,nfp,BLS release rule (third Friday after reference week)
+2015-09-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2015-09-04,USD,nfp,BLS release rule (third Friday after reference week)
+2015-09-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2015-09-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-09-17,USD,rate_decision,federalreserve.gov FOMC meetings
+2015-10-02,USD,nfp,BLS release rule (third Friday after reference week)
+2015-10-07,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-10-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2015-10-22,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2015-10-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2015-10-30,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-11-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2015-11-06,USD,nfp,BLS release rule (third Friday after reference week)
+2015-11-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2015-12-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2015-12-04,USD,nfp,BLS release rule (third Friday after reference week)
+2015-12-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2015-12-16,USD,rate_decision,federalreserve.gov FOMC meetings
+2015-12-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2016-01-08,USD,nfp,BLS release rule (third Friday after reference week)
+2016-01-14,GBP,rate_decision,bankofengland.co.uk MPC dates
+2016-01-21,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2016-01-27,USD,rate_decision,federalreserve.gov FOMC meetings
+2016-01-29,JPY,rate_decision,boj.or.jp monetary policy meetings
+2016-02-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2016-02-05,USD,nfp,BLS release rule (third Friday after reference week)
+2016-03-04,USD,nfp,BLS release rule (third Friday after reference week)
+2016-03-10,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2016-03-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2016-03-16,USD,rate_decision,federalreserve.gov FOMC meetings
+2016-03-17,GBP,rate_decision,bankofengland.co.uk MPC dates
+2016-04-01,USD,nfp,BLS release rule (third Friday after reference week)
+2016-04-14,GBP,rate_decision,bankofengland.co.uk MPC dates
+2016-04-21,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2016-04-27,USD,rate_decision,federalreserve.gov FOMC meetings
+2016-04-28,JPY,rate_decision,boj.or.jp monetary policy meetings
+2016-05-06,USD,nfp,BLS release rule (third Friday after reference week)
+2016-05-12,GBP,rate_decision,bankofengland.co.uk MPC dates
+2016-06-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2016-06-03,USD,nfp,BLS release rule (third Friday after reference week)
+2016-06-15,USD,rate_decision,federalreserve.gov FOMC meetings
+2016-06-16,GBP,rate_decision,bankofengland.co.uk MPC dates
+2016-06-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2016-07-08,USD,nfp,BLS release rule (third Friday after reference week)
+2016-07-14,GBP,rate_decision,bankofengland.co.uk MPC dates
+2016-07-21,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2016-07-27,USD,rate_decision,federalreserve.gov FOMC meetings
+2016-07-29,JPY,rate_decision,boj.or.jp monetary policy meetings
+2016-08-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2016-08-05,USD,nfp,BLS release rule (third Friday after reference week)
+2016-09-02,USD,nfp,BLS release rule (third Friday after reference week)
+2016-09-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2016-09-15,GBP,rate_decision,bankofengland.co.uk MPC dates
+2016-09-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2016-09-21,USD,rate_decision,federalreserve.gov FOMC meetings
+2016-10-07,USD,nfp,BLS release rule (third Friday after reference week)
+2016-10-20,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2016-11-01,JPY,rate_decision,boj.or.jp monetary policy meetings
+2016-11-02,USD,rate_decision,federalreserve.gov FOMC meetings
+2016-11-03,GBP,rate_decision,bankofengland.co.uk MPC dates
+2016-11-04,USD,nfp,BLS release rule (third Friday after reference week)
+2016-12-02,USD,nfp,BLS release rule (third Friday after reference week)
+2016-12-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2016-12-14,USD,rate_decision,federalreserve.gov FOMC meetings
+2016-12-15,GBP,rate_decision,bankofengland.co.uk MPC dates
+2016-12-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2017-01-06,USD,nfp,BLS release rule (third Friday after reference week)
+2017-01-19,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2017-01-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2017-02-01,USD,rate_decision,federalreserve.gov FOMC meetings
+2017-02-02,GBP,rate_decision,bankofengland.co.uk MPC dates
+2017-02-03,USD,nfp,BLS release rule (third Friday after reference week)
+2017-03-09,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2017-03-10,USD,nfp,BLS release rule (third Friday after reference week)
+2017-03-15,USD,rate_decision,federalreserve.gov FOMC meetings
+2017-03-16,GBP,rate_decision,bankofengland.co.uk MPC dates
+2017-03-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2017-04-07,USD,nfp,BLS release rule (third Friday after reference week)
+2017-04-27,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2017-04-27,JPY,rate_decision,boj.or.jp monetary policy meetings
+2017-05-03,USD,rate_decision,federalreserve.gov FOMC meetings
+2017-05-05,USD,nfp,BLS release rule (third Friday after reference week)
+2017-05-11,GBP,rate_decision,bankofengland.co.uk MPC dates
+2017-06-02,USD,nfp,BLS release rule (third Friday after reference week)
+2017-06-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2017-06-14,USD,rate_decision,federalreserve.gov FOMC meetings
+2017-06-15,GBP,rate_decision,bankofengland.co.uk MPC dates
+2017-06-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2017-07-07,USD,nfp,BLS release rule (third Friday after reference week)
+2017-07-20,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2017-07-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2017-07-26,USD,rate_decision,federalreserve.gov FOMC meetings
+2017-08-03,GBP,rate_decision,bankofengland.co.uk MPC dates
+2017-08-04,USD,nfp,BLS release rule (third Friday after reference week)
+2017-09-01,USD,nfp,BLS release rule (third Friday after reference week)
+2017-09-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2017-09-14,GBP,rate_decision,bankofengland.co.uk MPC dates
+2017-09-20,USD,rate_decision,federalreserve.gov FOMC meetings
+2017-09-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2017-10-06,USD,nfp,BLS release rule (third Friday after reference week)
+2017-10-26,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2017-10-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2017-11-01,USD,rate_decision,federalreserve.gov FOMC meetings
+2017-11-02,GBP,rate_decision,bankofengland.co.uk MPC dates
+2017-11-03,USD,nfp,BLS release rule (third Friday after reference week)
+2017-12-08,USD,nfp,BLS release rule (third Friday after reference week)
+2017-12-13,USD,rate_decision,federalreserve.gov FOMC meetings
+2017-12-14,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2017-12-14,GBP,rate_decision,bankofengland.co.uk MPC dates
+2017-12-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2018-01-05,USD,nfp,BLS release rule (third Friday after reference week)
+2018-01-23,JPY,rate_decision,boj.or.jp monetary policy meetings
+2018-01-25,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2018-01-31,USD,rate_decision,federalreserve.gov FOMC meetings
+2018-02-02,USD,nfp,BLS release rule (third Friday after reference week)
+2018-02-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2018-03-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2018-03-09,JPY,rate_decision,boj.or.jp monetary policy meetings
+2018-03-09,USD,nfp,BLS release rule (third Friday after reference week)
+2018-03-21,USD,rate_decision,federalreserve.gov FOMC meetings
+2018-03-22,GBP,rate_decision,bankofengland.co.uk MPC dates
+2018-04-06,USD,nfp,BLS release rule (third Friday after reference week)
+2018-04-26,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2018-04-27,JPY,rate_decision,boj.or.jp monetary policy meetings
+2018-05-02,USD,rate_decision,federalreserve.gov FOMC meetings
+2018-05-04,USD,nfp,BLS release rule (third Friday after reference week)
+2018-05-10,GBP,rate_decision,bankofengland.co.uk MPC dates
+2018-06-01,USD,nfp,BLS release rule (third Friday after reference week)
+2018-06-13,USD,rate_decision,federalreserve.gov FOMC meetings
+2018-06-14,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2018-06-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2018-06-21,GBP,rate_decision,bankofengland.co.uk MPC dates
+2018-07-06,USD,nfp,BLS release rule (third Friday after reference week)
+2018-07-26,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2018-07-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2018-08-01,USD,rate_decision,federalreserve.gov FOMC meetings
+2018-08-02,GBP,rate_decision,bankofengland.co.uk MPC dates
+2018-08-03,USD,nfp,BLS release rule (third Friday after reference week)
+2018-09-07,USD,nfp,BLS release rule (third Friday after reference week)
+2018-09-13,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2018-09-13,GBP,rate_decision,bankofengland.co.uk MPC dates
+2018-09-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2018-09-26,USD,rate_decision,federalreserve.gov FOMC meetings
+2018-10-05,USD,nfp,BLS release rule (third Friday after reference week)
+2018-10-25,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2018-10-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2018-11-01,GBP,rate_decision,bankofengland.co.uk MPC dates
+2018-11-02,USD,nfp,BLS release rule (third Friday after reference week)
+2018-11-08,USD,rate_decision,federalreserve.gov FOMC meetings
+2018-12-07,USD,nfp,BLS release rule (third Friday after reference week)
+2018-12-13,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2018-12-19,USD,rate_decision,federalreserve.gov FOMC meetings
+2018-12-20,GBP,rate_decision,bankofengland.co.uk MPC dates
+2018-12-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2019-01-04,USD,nfp,BLS release rule (third Friday after reference week)
+2019-01-23,JPY,rate_decision,boj.or.jp monetary policy meetings
+2019-01-24,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2019-01-30,USD,rate_decision,federalreserve.gov FOMC meetings
+2019-02-01,USD,nfp,BLS release rule (third Friday after reference week)
+2019-02-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2019-03-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2019-03-08,USD,nfp,BLS release rule (third Friday after reference week)
+2019-03-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2019-03-20,USD,rate_decision,federalreserve.gov FOMC meetings
+2019-03-21,GBP,rate_decision,bankofengland.co.uk MPC dates
+2019-04-05,USD,nfp,BLS release rule (third Friday after reference week)
+2019-04-10,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2019-04-25,JPY,rate_decision,boj.or.jp monetary policy meetings
+2019-05-01,USD,rate_decision,federalreserve.gov FOMC meetings
+2019-05-02,GBP,rate_decision,bankofengland.co.uk MPC dates
+2019-05-03,USD,nfp,BLS release rule (third Friday after reference week)
+2019-06-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2019-06-07,USD,nfp,BLS release rule (third Friday after reference week)
+2019-06-19,USD,rate_decision,federalreserve.gov FOMC meetings
+2019-06-20,GBP,rate_decision,bankofengland.co.uk MPC dates
+2019-06-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2019-07-05,USD,nfp,BLS release rule (third Friday after reference week)
+2019-07-25,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2019-07-30,JPY,rate_decision,boj.or.jp monetary policy meetings
+2019-07-31,USD,rate_decision,federalreserve.gov FOMC meetings
+2019-08-01,GBP,rate_decision,bankofengland.co.uk MPC dates
+2019-08-02,USD,nfp,BLS release rule (third Friday after reference week)
+2019-09-06,USD,nfp,BLS release rule (third Friday after reference week)
+2019-09-12,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2019-09-18,USD,rate_decision,federalreserve.gov FOMC meetings
+2019-09-19,GBP,rate_decision,bankofengland.co.uk MPC dates
+2019-09-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2019-10-04,USD,nfp,BLS release rule (third Friday after reference week)
+2019-10-24,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2019-10-30,USD,rate_decision,federalreserve.gov FOMC meetings
+2019-10-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2019-11-01,USD,nfp,BLS release rule (third Friday after reference week)
+2019-11-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2019-12-06,USD,nfp,BLS release rule (third Friday after reference week)
+2019-12-11,USD,rate_decision,federalreserve.gov FOMC meetings
+2019-12-12,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2019-12-19,GBP,rate_decision,bankofengland.co.uk MPC dates
+2019-12-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2020-01-03,USD,nfp,BLS release rule (third Friday after reference week)
+2020-01-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2020-01-23,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2020-01-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2020-01-30,GBP,rate_decision,bankofengland.co.uk MPC dates
+2020-02-07,USD,nfp,BLS release rule (third Friday after reference week)
+2020-03-06,USD,nfp,BLS release rule (third Friday after reference week)
+2020-03-12,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2020-03-26,GBP,rate_decision,bankofengland.co.uk MPC dates
+2020-04-03,USD,nfp,BLS release rule (third Friday after reference week)
+2020-04-27,JPY,rate_decision,boj.or.jp monetary policy meetings
+2020-04-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2020-04-30,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2020-05-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2020-05-08,USD,nfp,BLS release rule (third Friday after reference week)
+2020-05-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2020-06-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2020-06-05,USD,nfp,BLS release rule (third Friday after reference week)
+2020-06-10,USD,rate_decision,federalreserve.gov FOMC meetings
+2020-06-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2020-06-18,GBP,rate_decision,bankofengland.co.uk MPC dates
+2020-07-03,USD,nfp,BLS release rule (third Friday after reference week)
+2020-07-15,JPY,rate_decision,boj.or.jp monetary policy meetings
+2020-07-16,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2020-07-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2020-08-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2020-08-07,USD,nfp,BLS release rule (third Friday after reference week)
+2020-09-04,USD,nfp,BLS release rule (third Friday after reference week)
+2020-09-10,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2020-09-16,USD,rate_decision,federalreserve.gov FOMC meetings
+2020-09-17,GBP,rate_decision,bankofengland.co.uk MPC dates
+2020-09-17,JPY,rate_decision,boj.or.jp monetary policy meetings
+2020-10-02,USD,nfp,BLS release rule (third Friday after reference week)
+2020-10-29,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2020-10-29,JPY,rate_decision,boj.or.jp monetary policy meetings
+2020-11-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2020-11-05,USD,rate_decision,federalreserve.gov FOMC meetings
+2020-11-06,USD,nfp,BLS release rule (third Friday after reference week)
+2020-12-04,USD,nfp,BLS release rule (third Friday after reference week)
+2020-12-10,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2020-12-16,USD,rate_decision,federalreserve.gov FOMC meetings
+2020-12-17,GBP,rate_decision,bankofengland.co.uk MPC dates
+2020-12-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2021-01-08,USD,nfp,BLS release rule (third Friday after reference week)
+2021-01-21,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2021-01-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2021-01-27,USD,rate_decision,federalreserve.gov FOMC meetings
+2021-02-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2021-02-05,USD,nfp,BLS release rule (third Friday after reference week)
+2021-03-05,USD,nfp,BLS release rule (third Friday after reference week)
+2021-03-11,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2021-03-17,USD,rate_decision,federalreserve.gov FOMC meetings
+2021-03-18,GBP,rate_decision,bankofengland.co.uk MPC dates
+2021-03-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2021-04-02,USD,nfp,BLS release rule (third Friday after reference week)
+2021-04-22,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2021-04-27,JPY,rate_decision,boj.or.jp monetary policy meetings
+2021-04-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2021-05-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2021-05-07,USD,nfp,BLS release rule (third Friday after reference week)
+2021-06-04,USD,nfp,BLS release rule (third Friday after reference week)
+2021-06-10,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2021-06-16,USD,rate_decision,federalreserve.gov FOMC meetings
+2021-06-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2021-06-24,GBP,rate_decision,bankofengland.co.uk MPC dates
+2021-07-02,USD,nfp,BLS release rule (third Friday after reference week)
+2021-07-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2021-07-22,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2021-07-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2021-08-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2021-08-06,USD,nfp,BLS release rule (third Friday after reference week)
+2021-09-03,USD,nfp,BLS release rule (third Friday after reference week)
+2021-09-09,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2021-09-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2021-09-22,USD,rate_decision,federalreserve.gov FOMC meetings
+2021-09-23,GBP,rate_decision,bankofengland.co.uk MPC dates
+2021-10-08,USD,nfp,BLS release rule (third Friday after reference week)
+2021-10-28,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2021-10-28,JPY,rate_decision,boj.or.jp monetary policy meetings
+2021-11-03,USD,rate_decision,federalreserve.gov FOMC meetings
+2021-11-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2021-11-05,USD,nfp,BLS release rule (third Friday after reference week)
+2021-12-03,USD,nfp,BLS release rule (third Friday after reference week)
+2021-12-15,USD,rate_decision,federalreserve.gov FOMC meetings
+2021-12-16,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2021-12-16,GBP,rate_decision,bankofengland.co.uk MPC dates
+2021-12-17,JPY,rate_decision,boj.or.jp monetary policy meetings
+2022-01-07,USD,nfp,BLS release rule (third Friday after reference week)
+2022-01-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2022-01-26,USD,rate_decision,federalreserve.gov FOMC meetings
+2022-02-03,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2022-02-03,GBP,rate_decision,bankofengland.co.uk MPC dates
+2022-02-04,USD,nfp,BLS release rule (third Friday after reference week)
+2022-03-04,USD,nfp,BLS release rule (third Friday after reference week)
+2022-03-10,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2022-03-16,USD,rate_decision,federalreserve.gov FOMC meetings
+2022-03-17,GBP,rate_decision,bankofengland.co.uk MPC dates
+2022-03-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2022-04-01,USD,nfp,BLS release rule (third Friday after reference week)
+2022-04-14,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2022-04-28,JPY,rate_decision,boj.or.jp monetary policy meetings
+2022-05-04,USD,rate_decision,federalreserve.gov FOMC meetings
+2022-05-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2022-05-06,USD,nfp,BLS release rule (third Friday after reference week)
+2022-06-03,USD,nfp,BLS release rule (third Friday after reference week)
+2022-06-09,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2022-06-15,USD,rate_decision,federalreserve.gov FOMC meetings
+2022-06-16,GBP,rate_decision,bankofengland.co.uk MPC dates
+2022-06-17,JPY,rate_decision,boj.or.jp monetary policy meetings
+2022-07-08,USD,nfp,BLS release rule (third Friday after reference week)
+2022-07-21,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2022-07-21,JPY,rate_decision,boj.or.jp monetary policy meetings
+2022-07-27,USD,rate_decision,federalreserve.gov FOMC meetings
+2022-08-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2022-08-05,USD,nfp,BLS release rule (third Friday after reference week)
+2022-09-02,USD,nfp,BLS release rule (third Friday after reference week)
+2022-09-08,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2022-09-21,USD,rate_decision,federalreserve.gov FOMC meetings
+2022-09-22,GBP,rate_decision,bankofengland.co.uk MPC dates
+2022-09-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2022-10-07,USD,nfp,BLS release rule (third Friday after reference week)
+2022-10-27,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2022-10-28,JPY,rate_decision,boj.or.jp monetary policy meetings
+2022-11-02,USD,rate_decision,federalreserve.gov FOMC meetings
+2022-11-03,GBP,rate_decision,bankofengland.co.uk MPC dates
+2022-11-04,USD,nfp,BLS release rule (third Friday after reference week)
+2022-12-02,USD,nfp,BLS release rule (third Friday after reference week)
+2022-12-14,USD,rate_decision,federalreserve.gov FOMC meetings
+2022-12-15,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2022-12-15,GBP,rate_decision,bankofengland.co.uk MPC dates
+2022-12-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2023-01-06,USD,nfp,BLS release rule (third Friday after reference week)
+2023-01-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2023-02-01,USD,rate_decision,federalreserve.gov FOMC meetings
+2023-02-02,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2023-02-02,GBP,rate_decision,bankofengland.co.uk MPC dates
+2023-02-03,USD,nfp,BLS release rule (third Friday after reference week)
+2023-03-10,JPY,rate_decision,boj.or.jp monetary policy meetings
+2023-03-10,USD,nfp,BLS release rule (third Friday after reference week)
+2023-03-16,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2023-03-22,USD,rate_decision,federalreserve.gov FOMC meetings
+2023-03-23,GBP,rate_decision,bankofengland.co.uk MPC dates
+2023-04-07,USD,nfp,BLS release rule (third Friday after reference week)
+2023-04-28,JPY,rate_decision,boj.or.jp monetary policy meetings
+2023-05-03,USD,rate_decision,federalreserve.gov FOMC meetings
+2023-05-04,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2023-05-05,USD,nfp,BLS release rule (third Friday after reference week)
+2023-05-11,GBP,rate_decision,bankofengland.co.uk MPC dates
+2023-06-02,USD,nfp,BLS release rule (third Friday after reference week)
+2023-06-14,USD,rate_decision,federalreserve.gov FOMC meetings
+2023-06-15,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2023-06-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2023-06-22,GBP,rate_decision,bankofengland.co.uk MPC dates
+2023-07-07,USD,nfp,BLS release rule (third Friday after reference week)
+2023-07-26,USD,rate_decision,federalreserve.gov FOMC meetings
+2023-07-27,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2023-07-28,JPY,rate_decision,boj.or.jp monetary policy meetings
+2023-08-03,GBP,rate_decision,bankofengland.co.uk MPC dates
+2023-08-04,USD,nfp,BLS release rule (third Friday after reference week)
+2023-09-01,USD,nfp,BLS release rule (third Friday after reference week)
+2023-09-14,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2023-09-20,USD,rate_decision,federalreserve.gov FOMC meetings
+2023-09-21,GBP,rate_decision,bankofengland.co.uk MPC dates
+2023-09-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2023-10-06,USD,nfp,BLS release rule (third Friday after reference week)
+2023-10-26,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2023-10-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2023-11-01,USD,rate_decision,federalreserve.gov FOMC meetings
+2023-11-02,GBP,rate_decision,bankofengland.co.uk MPC dates
+2023-11-03,USD,nfp,BLS release rule (third Friday after reference week)
+2023-12-08,USD,nfp,BLS release rule (third Friday after reference week)
+2023-12-13,USD,rate_decision,federalreserve.gov FOMC meetings
+2023-12-14,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2023-12-14,GBP,rate_decision,bankofengland.co.uk MPC dates
+2023-12-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2024-01-05,USD,nfp,BLS release rule (third Friday after reference week)
+2024-01-23,JPY,rate_decision,boj.or.jp monetary policy meetings
+2024-01-25,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2024-01-31,USD,rate_decision,federalreserve.gov FOMC meetings
+2024-02-01,GBP,rate_decision,bankofengland.co.uk MPC dates
+2024-02-02,USD,nfp,BLS release rule (third Friday after reference week)
+2024-03-07,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2024-03-08,USD,nfp,BLS release rule (third Friday after reference week)
+2024-03-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2024-03-20,USD,rate_decision,federalreserve.gov FOMC meetings
+2024-03-21,GBP,rate_decision,bankofengland.co.uk MPC dates
+2024-04-05,USD,nfp,BLS release rule (third Friday after reference week)
+2024-04-11,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2024-04-26,JPY,rate_decision,boj.or.jp monetary policy meetings
+2024-05-01,USD,rate_decision,federalreserve.gov FOMC meetings
+2024-05-03,USD,nfp,BLS release rule (third Friday after reference week)
+2024-05-09,GBP,rate_decision,bankofengland.co.uk MPC dates
+2024-06-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2024-06-07,USD,nfp,BLS release rule (third Friday after reference week)
+2024-06-12,USD,rate_decision,federalreserve.gov FOMC meetings
+2024-06-14,JPY,rate_decision,boj.or.jp monetary policy meetings
+2024-06-20,GBP,rate_decision,bankofengland.co.uk MPC dates
+2024-07-05,USD,nfp,BLS release rule (third Friday after reference week)
+2024-07-18,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2024-07-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2024-07-31,USD,rate_decision,federalreserve.gov FOMC meetings
+2024-08-01,GBP,rate_decision,bankofengland.co.uk MPC dates
+2024-08-02,USD,nfp,BLS release rule (third Friday after reference week)
+2024-09-06,USD,nfp,BLS release rule (third Friday after reference week)
+2024-09-12,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2024-09-18,USD,rate_decision,federalreserve.gov FOMC meetings
+2024-09-19,GBP,rate_decision,bankofengland.co.uk MPC dates
+2024-09-20,JPY,rate_decision,boj.or.jp monetary policy meetings
+2024-10-04,USD,nfp,BLS release rule (third Friday after reference week)
+2024-10-17,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2024-10-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2024-11-01,USD,nfp,BLS release rule (third Friday after reference week)
+2024-11-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2024-11-07,USD,rate_decision,federalreserve.gov FOMC meetings
+2024-12-06,USD,nfp,BLS release rule (third Friday after reference week)
+2024-12-12,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2024-12-18,USD,rate_decision,federalreserve.gov FOMC meetings
+2024-12-19,GBP,rate_decision,bankofengland.co.uk MPC dates
+2024-12-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2025-01-03,USD,nfp,BLS release rule (third Friday after reference week)
+2025-01-24,JPY,rate_decision,boj.or.jp monetary policy meetings
+2025-01-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2025-01-30,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2025-02-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2025-02-07,USD,nfp,BLS release rule (third Friday after reference week)
+2025-03-06,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2025-03-07,USD,nfp,BLS release rule (third Friday after reference week)
+2025-03-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2025-03-19,USD,rate_decision,federalreserve.gov FOMC meetings
+2025-03-20,GBP,rate_decision,bankofengland.co.uk MPC dates
+2025-04-04,USD,nfp,BLS release rule (third Friday after reference week)
+2025-04-17,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2025-05-01,JPY,rate_decision,boj.or.jp monetary policy meetings
+2025-05-02,USD,nfp,BLS release rule (third Friday after reference week)
+2025-05-07,USD,rate_decision,federalreserve.gov FOMC meetings
+2025-05-08,GBP,rate_decision,bankofengland.co.uk MPC dates
+2025-06-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2025-06-06,USD,nfp,BLS release rule (third Friday after reference week)
+2025-06-17,JPY,rate_decision,boj.or.jp monetary policy meetings
+2025-06-18,USD,rate_decision,federalreserve.gov FOMC meetings
+2025-06-19,GBP,rate_decision,bankofengland.co.uk MPC dates
+2025-07-03,USD,nfp,BLS release rule (third Friday after reference week)
+2025-07-24,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2025-07-30,USD,rate_decision,federalreserve.gov FOMC meetings
+2025-07-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2025-08-01,USD,nfp,BLS release rule (third Friday after reference week)
+2025-08-07,GBP,rate_decision,bankofengland.co.uk MPC dates
+2025-09-05,USD,nfp,BLS release rule (third Friday after reference week)
+2025-09-11,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2025-09-17,USD,rate_decision,federalreserve.gov FOMC meetings
+2025-09-18,GBP,rate_decision,bankofengland.co.uk MPC dates
+2025-09-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2025-10-03,USD,nfp,BLS release rule (third Friday after reference week)
+2025-10-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2025-10-30,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2025-10-30,JPY,rate_decision,boj.or.jp monetary policy meetings
+2025-11-06,GBP,rate_decision,bankofengland.co.uk MPC dates
+2025-11-07,USD,nfp,BLS release rule (third Friday after reference week)
+2025-12-05,USD,nfp,BLS release rule (third Friday after reference week)
+2025-12-10,USD,rate_decision,federalreserve.gov FOMC meetings
+2025-12-18,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2025-12-18,GBP,rate_decision,bankofengland.co.uk MPC dates
+2025-12-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2026-01-02,USD,nfp,BLS release rule (third Friday after reference week)
+2026-01-23,JPY,rate_decision,boj.or.jp monetary policy meetings
+2026-01-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2026-02-05,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2026-02-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2026-02-06,USD,nfp,BLS release rule (third Friday after reference week)
+2026-03-06,USD,nfp,BLS release rule (third Friday after reference week)
+2026-03-18,USD,rate_decision,federalreserve.gov FOMC meetings
+2026-03-19,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2026-03-19,GBP,rate_decision,bankofengland.co.uk MPC dates
+2026-03-19,JPY,rate_decision,boj.or.jp monetary policy meetings
+2026-04-03,USD,nfp,BLS release rule (third Friday after reference week)
+2026-04-28,JPY,rate_decision,boj.or.jp monetary policy meetings
+2026-04-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2026-04-30,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2026-04-30,GBP,rate_decision,bankofengland.co.uk MPC dates
+2026-05-08,USD,nfp,BLS release rule (third Friday after reference week)
+2026-06-05,USD,nfp,BLS release rule (third Friday after reference week)
+2026-06-11,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2026-06-16,JPY,rate_decision,boj.or.jp monetary policy meetings
+2026-06-17,USD,rate_decision,federalreserve.gov FOMC meetings
+2026-06-18,GBP,rate_decision,bankofengland.co.uk MPC dates
+2026-07-03,USD,nfp,BLS release rule (third Friday after reference week)
+2026-07-23,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2026-07-29,USD,rate_decision,federalreserve.gov FOMC meetings
+2026-07-30,GBP,rate_decision,bankofengland.co.uk MPC dates
+2026-07-31,JPY,rate_decision,boj.or.jp monetary policy meetings
+2026-08-07,USD,nfp,BLS release rule (third Friday after reference week)
+2026-09-04,USD,nfp,BLS release rule (third Friday after reference week)
+2026-09-10,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2026-09-16,USD,rate_decision,federalreserve.gov FOMC meetings
+2026-09-17,GBP,rate_decision,bankofengland.co.uk MPC dates
+2026-09-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2026-10-02,USD,nfp,BLS release rule (third Friday after reference week)
+2026-10-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2026-10-29,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2026-10-30,JPY,rate_decision,boj.or.jp monetary policy meetings
+2026-11-05,GBP,rate_decision,bankofengland.co.uk MPC dates
+2026-11-06,USD,nfp,BLS release rule (third Friday after reference week)
+2026-12-04,USD,nfp,BLS release rule (third Friday after reference week)
+2026-12-09,USD,rate_decision,federalreserve.gov FOMC meetings
+2026-12-17,EUR,rate_decision,ecb.europa.eu monetary policy decisions
+2026-12-17,GBP,rate_decision,bankofengland.co.uk MPC dates
+2026-12-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2027-01-08,USD,nfp,BLS release rule (third Friday after reference week)
+2027-01-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2027-01-27,USD,rate_decision,federalreserve.gov FOMC meetings
+2027-02-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2027-02-05,USD,nfp,BLS release rule (third Friday after reference week)
+2027-03-05,USD,nfp,BLS release rule (third Friday after reference week)
+2027-03-17,USD,rate_decision,federalreserve.gov FOMC meetings
+2027-03-18,GBP,rate_decision,bankofengland.co.uk MPC dates
+2027-03-18,JPY,rate_decision,boj.or.jp monetary policy meetings
+2027-04-02,USD,nfp,BLS release rule (third Friday after reference week)
+2027-04-28,JPY,rate_decision,boj.or.jp monetary policy meetings
+2027-04-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2027-04-29,GBP,rate_decision,bankofengland.co.uk MPC dates
+2027-05-07,USD,nfp,BLS release rule (third Friday after reference week)
+2027-06-04,USD,nfp,BLS release rule (third Friday after reference week)
+2027-06-09,USD,rate_decision,federalreserve.gov FOMC meetings
+2027-06-11,JPY,rate_decision,boj.or.jp monetary policy meetings
+2027-06-17,GBP,rate_decision,bankofengland.co.uk MPC dates
+2027-07-02,USD,nfp,BLS release rule (third Friday after reference week)
+2027-07-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2027-07-28,USD,rate_decision,federalreserve.gov FOMC meetings
+2027-07-29,GBP,rate_decision,bankofengland.co.uk MPC dates
+2027-08-06,USD,nfp,BLS release rule (third Friday after reference week)
+2027-09-03,USD,nfp,BLS release rule (third Friday after reference week)
+2027-09-15,USD,rate_decision,federalreserve.gov FOMC meetings
+2027-09-16,GBP,rate_decision,bankofengland.co.uk MPC dates
+2027-09-22,JPY,rate_decision,boj.or.jp monetary policy meetings
+2027-10-08,USD,nfp,BLS release rule (third Friday after reference week)
+2027-10-27,USD,rate_decision,federalreserve.gov FOMC meetings
+2027-10-29,JPY,rate_decision,boj.or.jp monetary policy meetings
+2027-11-04,GBP,rate_decision,bankofengland.co.uk MPC dates
+2027-11-05,USD,nfp,BLS release rule (third Friday after reference week)
+2027-11-17,USD,rate_decision,federalreserve.gov FOMC meetings
+2027-12-03,USD,nfp,BLS release rule (third Friday after reference week)
+2027-12-16,GBP,rate_decision,bankofengland.co.uk MPC dates
+2027-12-17,JPY,rate_decision,boj.or.jp monetary policy meetings
