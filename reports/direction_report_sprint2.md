@@ -40,21 +40,25 @@ Not run yet: features v1 on the paid data does not exist. The code is ready:
 | random_forest | calibrated | 0.495 | 0.491 | 0.487 | 0.2504 | 0.6940 |
 | lightgbm | calibrated | 0.499 | 0.494 | 0.483 | 0.2501 | 0.6933 |
 | gru | calibrated | 0.498 | 0.495 | 0.488 | 0.2503 | 0.6938 |
-| chronos_zero_shot | zero-shot | to run | | | | |
+| chronos_zero_shot | zero-shot | 0.511 | 0.511 | 0.501 | 0.2533 | 0.7000 |
 
 Raw (uncalibrated) scores are in `reports/walk_forward_results.csv`. The best raw
-AUC was logistic regression at 0.503.
+AUC was logistic regression at 0.503. The Chronos row is in
+`reports/zero_shot_results.csv`.
 
 **Reading.** No model beats the base rate. Every log loss is at or above 0.6932,
 the score of always answering "the usual share of UP days". Every AUC is within
 0.024 of 0.5, which is about two standard errors for 2,349 predictions. The
-models, from the simplest to the GRU, find no usable signal in features v2.
+models, from the simplest to the GRU and the pretrained foundation model, find
+no usable signal.
 
-**Foundation model.** `src/models/zero_shot.py` (Chronos-Bolt small) was tested
-end to end with a randomly initialised Chronos-Bolt model, but the real weights
-could not be downloaded in the build environment. To run on a laptop with
-internet: `pip install -r requirements-deep.txt`, then
-`python src/models/zero_shot.py`.
+**Foundation model.** Chronos-Bolt small, given the last 256 daily returns of
+each pair, no training. Its accuracy of 0.511 is within noise (about 2 points
+for 2,349 predictions) and its AUC of 0.501 shows no ranking ability. Its
+probabilities are spread widely (0.18 to 0.85, standard deviation 0.056) but
+carry no information, so its log loss (0.700) is the worst in the table: it is
+confidently wrong. This matches the studies in the shortlist, where pretrained
+models gave only small, rare gains over a random walk on financial returns.
 
 ## 3. Engineered features: v1 vs v2
 
@@ -156,7 +160,8 @@ its inputs.
 | `src/models/sequence_model.py` | GRU challenger |
 | `src/models/zero_shot.py` | Chronos foundation model reference |
 | `reports/model_shortlist.md` | model shortlist |
-| `reports/walk_forward_results*.csv`, `reports/ablation_*.csv` | result tables |
+| `reports/walk_forward_results*.csv`, `reports/ablation_*.csv`, `reports/zero_shot_results.csv` | result tables |
+| `predictions/zero_shot_predictions.csv` | Chronos probabilities, evaluation dates only |
 | `predictions/predictions_v2.csv` | `date, pair, prob_up, model_version` |
 | `tests/test_walk_forward.py`, `tests/test_models_extra.py` | 13 tests (44 in the repo, all passing) |
 
@@ -175,7 +180,6 @@ python -m pytest
 
 ## Next steps
 
-- Run the foundation model with the real weights and add its row to section 2.
 - Rerun everything on the paid data when it arrives (sections 1 and 2).
 - Add sentiment to the ablation if the news trial is a go.
 - Sprint 3: freeze the model and run it once on 2023-01-01 onward.
