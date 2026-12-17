@@ -3,9 +3,13 @@
 Covers the two shared files built by the data pipeline. Pairs: EURUSD, GBPUSD,
 USDJPY. One row per trading day per pair ("long" format).
 
-**What a day means.** Prices come from Yahoo Finance daily bars. A bar runs
-from midnight to midnight London time. "Close of day D" is therefore midnight
-London time at the end of D, for all three pairs.
+**What a day means (corrected in Sprint 2).** Prices come from Yahoo Finance
+daily bars. The high and low cover midnight to midnight London time. The close
+does not always mean the end of that day: until 2009 it is the end-of-day
+price, but from about 2010 it is a snapshot taken at about 00:00 London at the
+START of day D. So since 2010, day D's high and low are recorded after day
+D's close and must not be used on row D. Details in
+`reports/data_validation_v2.md`.
 
 **Golden rule.** Every feature on a row dated D uses only prices up to and
 including the close of D. Only the label looks forward, to the next row.
@@ -65,3 +69,97 @@ Notes:
   20-day windows) and the last row of each pair (no next day, so no label).
 - **"Next row" is the next available trading day.** After a data gap this can
   be more than one calendar day later. See the data quality report.
+
+## Sprint 2 files
+
+### prices_hourly.parquet
+
+Location: `data/clean/prices_hourly.parquet`. Built by `python src/clean_hourly.py`.
+35,960 rows, 2024-12-19 to 2026-11-30 (Yahoo only keeps two years of hourly bars).
+
+| Column | Type | Meaning |
+|---|---|---|
+| `bar_start` | timestamp, UTC | When the hour began. The bar ends one hour later. |
+| `pair` | text | `EURUSD`, `GBPUSD` or `USDJPY`. |
+| `open`, `high`, `low`, `close` | number | Prices within that hour. |
+
+### events.csv
+
+Location: `data/clean/events.csv`. Built by `python src/events.py` from
+`data/raw/calendar/events_raw.csv`. One row per trading date and per
+(currency, event type).
+
+| Column | Type | Meaning |
+|---|---|---|
+| `date` | date | Trading day. |
+| `currency` | text | `USD`, `EUR`, `GBP` or `JPY`. |
+| `event_type` | text | `rate_decision` (Fed, ECB, Bank of England, Bank of Japan) or `nfp` (US non-farm payrolls). |
+| `days_until_event` | integer | Weekdays until the next scheduled event of this type. 0 = today. |
+
+Sources and coverage (2003 to 2027):
+
+| Currency | Event | Source |
+|---|---|---|
+| USD | rate decision | FOMC meeting pages, federalreserve.gov (last day of each meeting) |
+| EUR | rate decision | ECB monetary policy decision pages, ecb.europa.eu (2027 dates not published yet) |
+| GBP | rate decision | Bank of England MPC voting history spreadsheet + upcoming MPC dates page |
+| JPY | rate decision | Bank of Japan meeting minutes pages + meeting schedule page (last day of each meeting) |
+| USD | nfp | BLS release rule (third Friday after the week containing the 12th) |
+
+Unscheduled meetings are excluded because nobody knew them in advance
+(listed in `NOT_SCHEDULED` in `src/fetch_calendar.py`). A few Bank of England
+dates are corrected from vote day to announcement day.
+
+Known limits:
+- **CPI is not included.** The US CPI schedule is only on bls.gov, which blocks
+  scripts; euro area, UK and Japan CPI schedules have no machine-readable
+  history back to 2003.
+- NFP dates moved by US government shutdowns (October 2013, autumn 2025) are
+  not corrected.
+- Bank of Japan 2003-2005 shows 15-16 meetings a year; a few of these may be
+  extra meetings that were not scheduled in advance.
+
+### features_v2.parquet
+
+Location: `data/clean/features_v2.parquet`. Built by `python src/features_v2.py`.
+17,199 rows, 2004-09-03 to 2026-10-29 (5,733 per pair). No missing values.
+
+Timing: closes up to D; high and low up to D-1; scheduled event dates.
+
+| Column | Meaning |
+|---|---|
+| `ret_1d`, `ret_lag1/2/3/5` | As in v1. |
+| `ret_5d`, `ret_10d`, `ret_20d` | Return over the last 5, 10, 20 days. |
+| `ma_5_ratio`, `ma_20_ratio`, `ma_50_ratio`, `ma_200_ratio` | close / N-day average - 1. |
+| `ma_20_slope` | 20-day average / its value 5 days earlier - 1. |
+| `ma_50_slope` | 50-day average / its value 10 days earlier - 1. |
+| `rsi_14` | As in v1. |
+| `vol_5`, `vol_20`, `vol_60` | Standard deviation of daily returns over 5, 20, 60 days. |
+| `vol_ratio_5_60` | vol_5 / vol_60: is volatility rising? |
+| `atr_14_pct_prev` | v1's ATR, but using high/low up to D-1 only. |
+| `range_pct_prev` | (high - low) / close of day D-1. |
+| `day_of_week` | 0 = Monday ... 4 = Friday. |
+| `ret_1d_EURUSD`, `ret_1d_GBPUSD`, `ret_1d_USDJPY` | Same-day return of each pair (cross-pair moves). |
+| `usd_strength_1d` | Average dollar move: (-EURUSD - GBPUSD + USDJPY returns) / 3. |
+| `ev_rate_today`, `ev_rate_tomorrow` | 1 if a rate decision for either currency of the pair is on D / the next weekday. |
+| `ev_nfp_today`, `ev_nfp_tomorrow` | Same for US non-farm payrolls. |
+| `ev_days_to_next` | Weekdays until the next event of any type, capped at 10. |
+| `next_day_up` | Label, as in v1. |
+
+Dropped rows: the first 200 of each pair (the 200-day average needs history),
+the last row of each pair (no label), and dates where another pair has no price.
+
+### features_hourly_v2.parquet
+
+Location: `data/clean/features_hourly_v2.parquet`. 1,437 rows,
+2024-12-23 to 2026-10-29. Join to features_v2 on `date` and `pair`.
+Kept separate because two years of hourly history would cut features_v2 down
+to two years.
+
+| Column | Meaning |
+|---|---|
+| `hr_realized_vol_24h` | Square root of the sum of squared hourly log returns over the last 24 hourly bars. |
+| `hr_ret_6h` | Log return over the last 6 hourly bars. |
+
+Only hourly bars that ended by 00:00 London on day D are used.
+

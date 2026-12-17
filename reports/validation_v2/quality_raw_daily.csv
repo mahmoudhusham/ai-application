@@ -1,0 +1,4 @@
+pair,rows,first,last,duplicate_dates,missing_prices,weekend_rows,not_positive,ohlc_breaks,gaps_over_4_days,longest_gap_days,spikes_3pct_reversed,flat_bars
+EURUSD,5946,2003-12-01,2026-10-30,0,0,0,0,128,3,18,5,14
+GBPUSD,5958,2003-12-01,2026-10-30,0,0,0,0,104,2,6,0,17
+USDJPY,6966,2000-01-03,2026-10-30,0,0,0,0,263,3,18,4,5

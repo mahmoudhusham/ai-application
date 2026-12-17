@@ -1,0 +1,5 @@
+model,probs,accuracy,balanced_acc,f1,auc,brier,log_loss
+always_up,baseline,0.507,0.5,0.6729,,,
+repeat_yesterday,baseline,0.5028,0.5027,0.5097,,,
+coin_flip,baseline,0.5053,0.5053,0.5085,,,
+chronos_zero_shot,zero_shot,0.5109,0.5113,0.5002,0.5012,0.2533,0.7

@@ -1,0 +1,13 @@
+model,probs,accuracy,balanced_acc,f1,auc,brier,log_loss
+always_up,baseline,0.507,0.5,0.6729,,,
+repeat_yesterday,baseline,0.5028,0.5027,0.5097,,,
+coin_flip,baseline,0.4883,0.4883,0.4915,,,
+base_rate,baseline,,,,,0.25,0.6932
+logistic_regression,raw,0.5006,0.5,0.5249,0.5034,0.2505,0.6942
+logistic_regression,calibrated,0.5019,0.4994,0.5794,0.4958,0.2506,0.6943
+random_forest,raw,0.4896,0.4886,0.5266,0.4943,0.2506,0.6943
+random_forest,calibrated,0.4947,0.4914,0.5934,0.487,0.2504,0.694
+lightgbm,raw,0.4955,0.4952,0.5089,0.4999,0.2519,0.697
+lightgbm,calibrated,0.4989,0.4939,0.6325,0.4832,0.2501,0.6933
+gru,raw,0.5032,0.5025,0.5292,0.4963,0.2512,0.6955
+gru,calibrated,0.4977,0.4946,0.5903,0.4878,0.2503,0.6938
