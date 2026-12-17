@@ -1,0 +1,5 @@
+# Optional: only needed for the GRU (sequence_model.py) and the
+# foundation model (zero_shot.py). Install after requirements.txt:
+#   pip install -r requirements-deep.txt
+torch==2.16.0
+chronos-forecasting==3.0.0
