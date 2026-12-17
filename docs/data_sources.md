@@ -10,7 +10,7 @@ changes; every file after it keeps the same columns.
 |---|---|---|---|
 | `data/raw/{PAIR}.csv` | Yahoo daily bars (`src/download.py`) | 2000/2003 to 2026-10-30 | yes |
 | `data/raw/hourly/{PAIR}.csv` | Yahoo hourly bars (`src/download_hourly.py`) | 2024-12-19 to 2026-11-30 | yes |
-| `data/raw/calendar/events_raw.csv` | Fed, ECB websites and the BLS release rule (`src/fetch_calendar.py`) | 2003 to 2027 | yes |
+| `data/raw/calendar/events_raw.csv` | Fed, ECB, Bank of England and Bank of Japan websites, and the BLS release rule (`src/fetch_calendar.py`) | 2003 to 2027 | yes |
 
 Pairs: EURUSD, GBPUSD, USDJPY (the Sprint 1 pairs; the paid-API pair list is
 still an open team decision).
@@ -27,6 +27,13 @@ give slightly different numbers because Yahoo revises its history.
   live in a separate file (`features_hourly_v2.parquet`) instead of inside
   `features_v2.parquet`.
 - **No bid/ask or spread.** Kur's cost assumptions stay as fixed spreads.
+- **Economic calendar has no CPI.** bls.gov blocks scripts, so US CPI release
+  dates could not be downloaded. They can be added later by saving the BLS
+  release schedule pages by hand.
+- **The calendar does not update itself.** Run
+  `python src/build_all.py --download` (or `python src/fetch_calendar.py`) to
+  pick up newly announced meeting dates. NFP dates are generated up to
+  `LAST_YEAR` in `src/fetch_calendar.py`.
 - **Daily close timing changes around 2010.** See
   `reports/data_validation_v2.md`. This affects which columns may be used.
 

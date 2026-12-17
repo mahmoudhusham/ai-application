@@ -113,6 +113,22 @@ def test_event_flags_follow_the_pair_currencies(features):
     # 24 July 2025: ECB decision -> only EURUSD contains EUR
     assert f.loc[(pd.Timestamp("2025-07-24"), "EURUSD"), "ev_rate_today"] == 1
     assert f.loc[(pd.Timestamp("2025-07-24"), "GBPUSD"), "ev_rate_today"] == 0
+    # 6 November 2025: Bank of England -> only GBPUSD
+    day = pd.Timestamp("2025-11-06")
+    assert [f.loc[(day, p), "ev_rate_today"] for p in ["EURUSD", "GBPUSD", "USDJPY"]] == [0, 1, 0]
+    # 19 December 2025: Bank of Japan -> only USDJPY
+    day = pd.Timestamp("2025-12-19")
+    assert [f.loc[(day, p), "ev_rate_today"] for p in ["EURUSD", "GBPUSD", "USDJPY"]] == [0, 0, 1]
+
+
+def test_calendar_has_only_scheduled_events():
+    raw = pd.read_csv("data/raw/calendar/events_raw.csv", parse_dates=["event_date"])
+    emergency = [("EUR", "2008-10-08"), ("GBP", "2008-10-08"), ("GBP", "2020-03-11"),
+                 ("GBP", "2020-03-19"), ("JPY", "2020-03-16"), ("JPY", "2010-08-30")]
+    for currency, day in emergency:
+        hit = raw[(raw["currency"] == currency) & (raw["event_date"] == day)]
+        assert hit.empty, (currency, day)
+    assert set(raw["currency"]) == {"USD", "EUR", "GBP", "JPY"}
 
 
 # --------------------------------------------------------------- hourly

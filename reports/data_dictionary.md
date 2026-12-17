@@ -92,15 +92,32 @@ Location: `data/clean/events.csv`. Built by `python src/events.py` from
 | Column | Type | Meaning |
 |---|---|---|
 | `date` | date | Trading day. |
-| `currency` | text | `USD` or `EUR` so far. |
-| `event_type` | text | `rate_decision` (FOMC, ECB) or `nfp` (US non-farm payrolls). |
+| `currency` | text | `USD`, `EUR`, `GBP` or `JPY`. |
+| `event_type` | text | `rate_decision` (Fed, ECB, Bank of England, Bank of Japan) or `nfp` (US non-farm payrolls). |
 | `days_until_event` | integer | Weekdays until the next scheduled event of this type. 0 = today. |
 
-Sources: FOMC meeting dates (federalreserve.gov), ECB monetary policy decisions
-(ecb.europa.eu), NFP from the BLS release rule (third Friday after the week
-containing the 12th; shutdown delays in October 2013 and autumn 2025 are not
-corrected). Unscheduled decisions are excluded. **Not yet included:** Bank of
-England and Bank of Japan decisions, CPI releases.
+Sources and coverage (2003 to 2027):
+
+| Currency | Event | Source |
+|---|---|---|
+| USD | rate decision | FOMC meeting pages, federalreserve.gov (last day of each meeting) |
+| EUR | rate decision | ECB monetary policy decision pages, ecb.europa.eu (2027 dates not published yet) |
+| GBP | rate decision | Bank of England MPC voting history spreadsheet + upcoming MPC dates page |
+| JPY | rate decision | Bank of Japan meeting minutes pages + meeting schedule page (last day of each meeting) |
+| USD | nfp | BLS release rule (third Friday after the week containing the 12th) |
+
+Unscheduled meetings are excluded because nobody knew them in advance
+(listed in `NOT_SCHEDULED` in `src/fetch_calendar.py`). A few Bank of England
+dates are corrected from vote day to announcement day.
+
+Known limits:
+- **CPI is not included.** The US CPI schedule is only on bls.gov, which blocks
+  scripts; euro area, UK and Japan CPI schedules have no machine-readable
+  history back to 2003.
+- NFP dates moved by US government shutdowns (October 2013, autumn 2025) are
+  not corrected.
+- Bank of Japan 2003-2005 shows 15-16 meetings a year; a few of these may be
+  extra meetings that were not scheduled in advance.
 
 ### features_v2.parquet
 
