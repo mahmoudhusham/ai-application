@@ -1,0 +1,4 @@
+variant,n_features,accuracy,balanced_acc,f1,auc,brier,log_loss,delta_auc,delta_log_loss,effect
+all features,33,0.5019,0.4994,0.5794,0.4958,0.2506,0.6943,,,
+without regime,31,0.4947,0.4924,0.5669,0.4984,0.2506,0.6943,0.0026,0.0001,no clear difference
+without events,28,0.5006,0.4979,0.5854,0.4932,0.2504,0.6939,-0.0025,-0.0003,no clear difference

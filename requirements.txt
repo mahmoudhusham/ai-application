@@ -5,3 +5,4 @@ pyarrow==26.0.1
 yfinance==1.8.0
 pytest==9.2.0
 matplotlib==3.11.2
+lightgbm==4.7.0

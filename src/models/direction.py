@@ -5,6 +5,7 @@ and a random forest, logs each run and exports the predicted probabilities.
 
 Run from the repo folder:
     python src/models/direction.py
+    python src/models/direction.py --features data/clean/features_v1_paid.parquet --label paid   (paid data)
 """
 import argparse
 import json
@@ -24,8 +25,8 @@ ROOT = Path(__file__).resolve().parents[2]
 
 FEATURES_PATH = ROOT / "data" / "clean" / "features_v1.parquet"
 LOG_PATH = ROOT / "reports" / "experiment_log.csv"
-TABLE_PATH = ROOT / "reports" / "validation_table.csv"
-PRED_PATH = ROOT / "predictions" / "predictions_v1.csv"
+REPORTS_DIR = ROOT / "reports"
+PRED_DIR = ROOT / "predictions"
 
 # Split dates: train up to TRAIN_END, validation up to VAL_END, test after that
 TRAIN_END = "2019-12-31"
@@ -130,8 +131,13 @@ def log_experiment(row: dict):
 
 
 # ---------------------------------------------------------------- main
-def main(features_path: Path, train_end: str, val_end: str):
+def main(features_path: Path, train_end: str, val_end: str, label: str = ""):
     rng = np.random.default_rng(SEED)
+    # label tags the data source (for example "paid") so runs on different
+    # data never overwrite each other's output files
+    suffix = f"_{label}" if label else ""
+    table_path = REPORTS_DIR / f"validation_table{suffix}.csv"
+    pred_path = PRED_DIR / f"predictions_v1{suffix}.csv"
     df = load_features(features_path)
     df["_yesterday"] = yesterday_direction(df)
 
@@ -170,7 +176,8 @@ def main(features_path: Path, train_end: str, val_end: str):
     for name, pred in baseline_predictions(len(y_va), val["_yesterday"], rng).items():
         m = metrics(y_va, pred)
         results.append({"model": name, **m})
-        log_experiment({"time": stamp, "model": name, "features": "none",
+        log_experiment({"time": stamp, "data": label or "default",
+                        "model": name, "features": "none",
                         "settings": "-", "split": split_txt,
                         **{f"val_{k}": round(v, 4) for k, v in m.items()}})
 
@@ -182,8 +189,8 @@ def main(features_path: Path, train_end: str, val_end: str):
         m = metrics(y_va, (prob >= 0.5).astype(int))
         results.append({"model": name, **m})
         fitted[name] = model
-        log_experiment({"time": stamp, "model": name,
-                        "features": json.dumps(feature_cols),
+        log_experiment({"time": stamp, "data": label or "default",
+                        "model": name, "features": json.dumps(feature_cols),
                         "settings": str(model.get_params(deep=False))[:300],
                         "split": split_txt,
                         **{f"val_{k}": round(v, 4) for k, v in m.items()}})
@@ -205,17 +212,17 @@ def main(features_path: Path, train_end: str, val_end: str):
     out["prob_up"] = fitted[best].predict_proba(keep[feature_cols])[:, 1].round(4)
     out["model_version"] = MODEL_VERSION
     out["date"] = out["date"].dt.strftime("%Y-%m-%d")
-    PRED_PATH.parent.mkdir(parents=True, exist_ok=True)
-    out.to_csv(PRED_PATH, index=False)
-    print(f"Wrote {PRED_PATH} ({len(out)} rows)\n")
+    pred_path.parent.mkdir(parents=True, exist_ok=True)
+    out.to_csv(pred_path, index=False)
+    print(f"Wrote {pred_path} ({len(out)} rows)\n")
 
     # random forest feature importance
     imp = pd.Series(fitted["random_forest"].feature_importances_,
                     index=feature_cols).sort_values(ascending=False)
     print("Random forest feature importance:")
     print(imp.round(3).to_string())
-    TABLE_PATH.parent.mkdir(parents=True, exist_ok=True)
-    table.to_csv(TABLE_PATH)
+    table_path.parent.mkdir(parents=True, exist_ok=True)
+    table.to_csv(table_path)
 
 
 if __name__ == "__main__":
@@ -223,5 +230,6 @@ if __name__ == "__main__":
     ap.add_argument("--features", default=str(FEATURES_PATH))
     ap.add_argument("--train-end", default=TRAIN_END)
     ap.add_argument("--val-end", default=VAL_END)
+    ap.add_argument("--label", default="", help="data source tag, e.g. paid")
     a = ap.parse_args()
-    main(Path(a.features), a.train_end, a.val_end)
+    main(Path(a.features), a.train_end, a.val_end, a.label)
